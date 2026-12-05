@@ -2,7 +2,7 @@
 
 ## macOS
 
-Use the macOS disk image attached to the release. Open it and drag tocking to Applications. Launch it from Applications. Match the app's published version and signing identity with the release notes.
+Choose the Apple Silicon ZIP for a Mac with an Apple chip or the Intel ZIP for an Intel Mac. Extract the ZIP and move tocking to Applications, then launch it from Applications. Match the app's published version and signing identity with the release notes. Older previews may provide a disk image instead.
 
 Do not remove quarantine attributes or disable Gatekeeper. If macOS refuses a package, report the exact message and the release version.
 
