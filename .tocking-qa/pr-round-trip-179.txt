@@ -1,0 +1,2 @@
+Synthetic tocking GitHub pull-request notification QA.
+No customer data or credentials. Never merge this test branch.
